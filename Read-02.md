@@ -1,0 +1,4 @@
+## jQuery 
+is  library in the java script take the element in HTML and give it css properties  it's a  short and fast way  to write a code , you access the  html element by using $ ..the jQuery has to much method we can use it to make our code repelled and easy to debugging for example we can get the content of element by using html() or text() methods  .we put the JQuery in the our page by using <script > tag before the closing of </body>
+## pair programming
+pair programming commonly involves two roles: the Driver and the Navigator. it has a 6 reasons like you can learn from fellow students and learn more about social  skills and job interview readiness 
